@@ -13,7 +13,7 @@ do_somenthing = AnimeStyled(apikey, input)
 ### Waifu Random
 ```python
 # import here
-# <class RyuzakiLib.types.waifu.AnimeStyled>
+# <class RyuzakiLib.types.waifu.SendWaifuRandom>
 
 waifu_sender = SendWaifuRandom()
 image_url = waifu_sender.send_waifu_pics()
