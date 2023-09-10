@@ -55,7 +55,17 @@ send = code.now_send_text()
 # < class RyuzakiLib.hackertools.ipinfo.WhoisIpHacker >
 
 code = await WhoisIpHacker(1243003)
-test code.get_ipaddres_data()
+test = code.get_ipaddres_data()
+# code here
+```
+
+### Openai Ai Token
+```python
+# < class RyuzakiLib.hackertools.openai.OpenAiToken >
+
+code = await OpenAiToken("apikey token")
+text = code.message_output()
+img = code.photo_output()
 # code here
 ```
 
