@@ -3,18 +3,30 @@
 * Get hugging token : [APIKEY HERE](https://huggingface.co/settings/tokens)
 
 ```python
-# <class RyuzakiLib.types.anime.AnimeStyled>
+# < class RyuzakiLib.types.anime.AnimeStyled >
 
 from RyuzakiLib.types import AnimeStyled
 
-do_somenthing = AnimeStyled(apikey, input)
+code = AnimeStyled(apikey, input)
+img = code.NowSendImage()
 # logic code here
 ```
-### Waifu Random
+### Waifu random
 ```python
 # import here
-# <class RyuzakiLib.types.waifu.SendWaifuRandom>
+# < class RyuzakiLib.types.waifu.SendWaifuRandom >
 
-waifu_sender = SendWaifuRandom()
-image_url = waifu_sender.send_waifu_pics()
+code = SendWaifuRandom()
+image_url = code.send_waifu_pics()
 # logic code here
+
+### Face Dark
+```python
+# import here
+# < class RyuzakiLib.types.facedark.FaceDark >
+
+code = FaceDark(file_path)
+image_url = code.check_detect()
+# logic code here
+
+
