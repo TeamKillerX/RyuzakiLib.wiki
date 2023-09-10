@@ -1,0 +1,35 @@
+### Import All
+```python
+from RyuzakiLib.hackertools.chatgpt import RendyDevChat
+from RyuzakiLib.hackertools.github import GithubUsername
+from RyuzakiLib.hackertools.rmbg import RemoveBg
+from RyuzakiLib.hackertools.reverse import GoogleReverseImage
+from RyuzakiLib.hackertools.ipinfo import WhoisIpHacker
+from RyuzakiLib.hackertools.ocrapi import OcrApiUrl
+from RyuzakiLib.hackertools.prefixes import CustomPrefixes
+```
+### Example Chatgpt
+```python
+from pyrogram import Client, filters
+from pyrogram.types import Message
+
+from RyuzakiLib.hackertools.chatgpt import RendyDevChat
+
+query = "Hello World"
+response = RendyDevChat(query).get_response(message)
+await message.reply(response)
+```
+
+### Example Reverse 
+```python
+from pyrogram import Client, filters
+from pyrogram.types import Message
+
+from RyuzakiLib.hackertools.reverse import GoogleReverseImage
+
+url = "https://example/jpg"
+apikey = "api key token"
+response = GoogleReverseImage(url, apikey)
+results = response.get_reverse()
+print(results)
+```
