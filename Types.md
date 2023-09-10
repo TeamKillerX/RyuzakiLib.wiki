@@ -19,6 +19,7 @@ img = code.NowSendImage()
 code = SendWaifuRandom()
 image_url = code.send_waifu_pics()
 # logic code here
+```
 
 ### Face Dark
 ```python
