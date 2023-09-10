@@ -33,3 +33,29 @@ response = GoogleReverseImage(url, apikey)
 results = response.get_reverse()
 print(results)
 ```
+
+### Github Info Data
+```python
+# < class RyuzakiLib.hackertools.github.GithubUsername >
+
+hacking = await GithubUsername(username).get_github_data()
+# code here
+```
+### Ocr image to text
+```python
+
+# < class RyuzakiLib.hackertools.ocrapi.OcrApiUrl >
+
+code = await OcrApiUrl(api_key, url, language)
+send = code.now_send_text()
+# code here
+```
+### Whois Ip Address
+```python
+# < class RyuzakiLib.hackertools.ipinfo.WhoisIpHacker >
+
+code = await WhoisIpHacker(1243003)
+test code.get_ipaddres_data()
+# code here
+```
+
